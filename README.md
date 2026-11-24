@@ -34,7 +34,7 @@
 - 大纲定位型速测、间隔重复等可运行脚本
 - 全国通用，报名／合格线／评审按考区区分
 
-计划于 2027 版大纲发布后上架 WorkBuddy 开放平台。
+**已在 WorkBuddy 开放平台上线**（按月订阅）。想直接用完整版，可打开：[高会备考教练 · 方法版](https://www.workbuddy.cn/share/asset?shareCode=jRhH9ps4itfgOjQUGWAd5z&sig=6Azgeuj2fH0eMNrq)。知识内核基于 2026 版大纲；2027 版发布后会更新。
 
 ## 说明
 
