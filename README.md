@@ -36,6 +36,12 @@
 
 **已在 WorkBuddy 开放平台上线**（按月订阅）。想直接用完整版，可打开：[高会备考教练 · 方法版](https://www.workbuddy.cn/share/asset?shareCode=jRhH9ps4itfgOjQUGWAd5z&sig=6Azgeuj2fH0eMNrq)。知识内核基于 2026 版大纲；2027 版发布后会更新。
 
+## 开卷索引工具
+
+配套的**「高会开卷速查索引生成器」**也已上线（一次性买断）。上传自己的教材 PDF → 生成"考点 → 你这本书的页码"速查表，打印装订带进考场；或直接用内置 195 条大纲生成考点清单。
+
+[打开工具](https://www.workbuddy.cn/share/asset?shareCode=AR0cPw6YW0iyOimF0vuA5D&sig=AMavubQBhyVnfTwD)
+
 ## 说明
 
 模板为方法层原创，可自由使用。知识点解释须带出处；不含教材正文、真题与机构题库。知识内核基于 2026 版大纲，2027 版发布后须差异核对。2027 考务日程未公布，报名、合格线、考试日期以财政部会计资格评价中心及本省财政厅当年公告为准；评审以属地或单位评委会当年通知为准。
